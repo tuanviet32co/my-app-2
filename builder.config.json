@@ -1,0 +1,6 @@
+{
+  "command": "pnpx expo start -c",
+  "serverUrl": "exp://192.168.2.6:8081",
+  "authenticateProxy": false,
+  "commitMode": "commits"
+}
